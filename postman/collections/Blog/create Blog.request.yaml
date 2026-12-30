@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/blog
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\":\"kalam\", \r
+
+    \    \"content\":\"ayhaga\", \r
+
+    \    \"author\":16\r
+
+    }"
+order: 1000

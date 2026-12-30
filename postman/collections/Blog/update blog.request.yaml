@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/blog/3
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\":\"kalam\", \r
+
+    \    \"content\":\"ayhagatanyyyyy\"\r
+
+    }"
+order: 2000

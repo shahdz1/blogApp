@@ -1,0 +1,24 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/user/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"fullName\": \"hossam mohamed\",\r
+
+    \    \"id\": 1,\r
+
+    \    \"firstName\": \"hossam\",\r
+
+    \    \"lastName\": \"mohamed\",\r
+
+    \    \"email\": \"hoss@gmail.com\",\r
+
+    \    \"password\": \"12345\",\r
+
+    \    \"gender\": \"male\"\r
+
+    }"
+order: 8000
